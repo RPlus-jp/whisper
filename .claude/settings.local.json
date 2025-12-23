@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell -NoProfile -ExecutionPolicy Bypass -File \"F:\\projects\\whisper\\create_shortcut.ps1\")",
+      "Bash(powershell:*)",
+      "Bash(dir /b \"F:\\\\projects\\\\whisper\")",
+      "Bash(git init:*)",
+      "Bash(dir:*)",
+      "Bash(gh repo create:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

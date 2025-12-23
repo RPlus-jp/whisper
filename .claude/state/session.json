@@ -1,0 +1,21 @@
+{
+  "session_id": "session-1766499556",
+  "started_at": "2025-12-23T14:19:15Z",
+  "cwd": "/f/projects/whisper",
+  "project_name": "whisper",
+  "prompt_seq": 0,
+  "git": {
+    "branch": "(no git)",
+    "uncommitted_changes": 0,
+    "last_commit": "none"
+  },
+  "plans": {
+    "exists": false,
+    "last_modified": 0,
+    "wip_tasks": 0,
+    "todo_tasks": 0,
+    "pending_tasks": 0,
+    "completed_tasks": 0
+  },
+  "changes_this_session": []
+}
